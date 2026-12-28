@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
-  "method": "Ranking editorial (não oficial): resultados de 3 estrelas, tamanho da amostra, uso em famílias de ataque distintas, versatilidade, desbloqueios e utilidade em CVs futuros. Dados ranqueados de 14–23/12 e temporada de novembro. Supertropas contam na tropa-base; esquadrões têm pesquisa própria no CV19. Pets ponderam também desempenho, encaixe com diferentes heróis e alternativas disponíveis. CV1–6: aproximação pelo CV7.",
+  "updated": "2026-12-28",
+  "method": "Ranking editorial (não oficial): resultados de 3 estrelas, tamanho da amostra, uso em famílias de ataque distintas, versatilidade, desbloqueios e utilidade em CVs futuros. Dados ranqueados de 14–23/12 e temporada de novembro. Supertropas contam na tropa-base; esquadrões têm pesquisa própria no CV19. Pets ponderam também desempenho, encaixe com diferentes heróis e alternativas disponíveis. CV1–6: aproximação pelo CV7. Revisão do laboratório em 28/12/2026 com amostras ranqueadas de 20 a 27/12 e composições do Army IQ como referência editorial. No CV15, Servo (base do Super Servo) sobe de A para S. A composição com Balões-Foguete e Curadoras teve 26,6% de uso e 49,0% de 3 estrelas na amostra ranqueada de 21 a 27/12.",
   "sources": [
     "https://goofygoblins.gg/tier-list/th7",
     "https://goofygoblins.gg/tier-list/th8",
@@ -30,7 +30,8 @@
     "https://wiki.clashperk.com/spells/totem-spell",
     "https://wiki.clashperk.com/spells/skeleton-spell",
     "https://wiki.clashperk.com/spells/poison-spell",
-    "https://support.supercell.com/clash-of-clans/en/articles/squads.html"
+    "https://support.supercell.com/clash-of-clans/en/articles/squads.html",
+    "https://www.clashchamps.com/army-iq/th15-armies/"
   ],
   "tiers": {
     "7": {
@@ -378,12 +379,12 @@
         4000110,
         26000005,
         26000035,
-        26000002
+        26000002,
+        4000010
       ],
       "A": [
         4000015,
         4000023,
-        4000010,
         4000017,
         26000009,
         26000010,
